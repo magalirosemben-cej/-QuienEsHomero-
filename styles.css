@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background: radial-gradient(
+        circle,
+        #3fc6e0,
+        #6dbbc9,
+        #7cf3b2,
+        #f07354
+    );
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    color: #263238;
+}
+
+.todo {
+    width: 950px;
+    max-width: 100%;
+    background-color: rgb(255, 255, 232);
+    border: 3px solid #7cf3b2;
+    padding: 35px;
+    margin: 20px auto;
+    border-radius: 25px;
+
+    /* Sombra para que la tarjeta parezca flotando */
+    box-shadow: 0 10px 30px rgba(0, 90, 120, 0.25);
+}
+
+
+h1 {
+    color: #094363;
+    text-align: center;
+    font-family: "Pacifico", cursive;
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 30px;
+
+    /* Sombra suave en el texto */
+    text-shadow: 2px 2px 5px rgba(0, 119, 182, 0.2);
+}
+
+h2 {
+    color: #94030f;
+    text-align: center;
+    font-size: 27px;
+    margin-top: 35px;
+    margin-bottom: 25px;
+}
+
+p {
+    color: #263238;
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+}
+
+.tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    background: linear-gradient(
+        to right,
+        #e0f7fa,
+        #ffffff
+    );
+
+    padding: 25px;
+    border-radius: 20px;
+    border-left: 6px solid #00a896;
+}
+
+
+.tarjeta p {
+    flex: 1;
+    margin: 0;
+}
+
+
+.tarjeta img {
+    width: 300px;
+    height: 300px;
+    min-width: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+
+    /* Sombra siguiendo la forma circular */
+    filter: drop-shadow(0 5px 10px rgba(0, 150, 136, 0.3));
+
+    /* Transición para el efecto hover */
+    transition: transform 0.3s ease;
+}
+
+.tarjeta img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+
+.laotraparte {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+.laotraparte ul {
+    flex: 1;
+    margin: 0;
+    padding-left: 25px;
+}
+
+
+.laotraparte li {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.laotraparte img {
+    width: 300px;
+    height: 300px;
+    min-width: 300px;
+    min-height: 300px;
+    object-fit: cover;
+    border-radius: 10%;
+
+    filter: drop-shadow(0 5px 10px rgba(0, 150, 136, 0.3));
+
+    transition: transform 0.3s ease;
+}
+
+.laotraparte img:hover {
+    transform: scale(1.05);
+}
+
+
+.fin {
+    margin-top: 35px;
+    padding: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #e0f7fa,
+        #e8f5e9
+    );
+
+    border-radius: 20px;
+    border: 2px solid #80cbc4;
+}
+
+
+.fin p {
+    margin-bottom: 15px;
+}
+
+.mensaje {
+    text-align: center;
+    border: 2px solid #e63946;
+    padding: 15px;
+    margin-top: 25px;
+    font-weight: 700;
+    color: #e63946;
+    border-radius: 15px;
+    background-color: white;
+
+    /* Sombra */
+    box-shadow: 0 4px 12px rgba(230, 57, 70, 0.15);
+}
